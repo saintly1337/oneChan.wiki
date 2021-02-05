@@ -1,4 +1,4 @@
-* How to add Boards?
+# How to add Boards?
 
 Easily write this in the comand line while in sqlite
 
