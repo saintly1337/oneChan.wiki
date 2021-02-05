@@ -1,0 +1,3 @@
+# how to add boards?
+
+easily write this in the comand line while in sqlite
